@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Redirecting...</title>
+    <script>
+      (function () {
+        var base = "/AC7-RANK/";
+        var path = window.location.pathname;
+        if (path.indexOf(base) === 0) {
+          var route = path.slice(base.length);
+          var target = base + "?route=" + encodeURIComponent(route + window.location.search + window.location.hash);
+          window.location.replace(target);
+        } else {
+          window.location.replace(base);
+        }
+      }());
+    </script>
+  </head>
+  <body></body>
+</html>
